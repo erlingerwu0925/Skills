@@ -18,7 +18,7 @@
 
 目录 `.agents/skills` 适用于以本仓库作为工作仓库的 Codex。其他项目请复制这八个子目录到目标项目的 `.agents/skills`，或个人目录 `~/.agents/skills`。Skill 提供的是操作指令与辅助脚本，并不意味着外部运行环境已安装 Python 包、LibreOffice 或其他必要依赖。运行外部脚本前请检查源码与依赖，并依据上游要求安装。Skill 是第三方内容，不代表 OpenAI 的官方认可。
 
-## 艺术设计（六项第三方 Skill）
+## 艺术设计（七项第三方 Skill）
 
 | 本仓库入口 | 上游 | 许可证 |
 |---|---|---|
@@ -28,5 +28,6 @@
 | [ academic-poster ](.agents/skills/academic-poster/SKILL.md) | https://github.com/YJlang/academic-poster | MIT |
 | [ impeccable ](.agents/skills/impeccable/SKILL.md) | https://github.com/pbakaus/impeccable | Apache-2.0 |
 | [ canvas-design ](.agents/skills/canvas-design/SKILL.md) | https://github.com/anthropics/skills | Apache-2.0 |
+| [ hallmark ](.agents/skills/hallmark/SKILL.md) | [Nutlope/hallmark](https://github.com/Nutlope/hallmark/tree/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/skills/hallmark) | [MIT](.agents/skills/hallmark/LICENSE) |
 
 上述项目原始署名与 LICENSE / NOTICE 已保留在对应 Skill 目录。导入 Skill 不代表图像服务、字体、Python/LibreOffice 或其他外部依赖已安装；使用前应审查上游脚本。

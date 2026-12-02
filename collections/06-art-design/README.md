@@ -10,5 +10,6 @@
 | [academic-poster](../../.agents/skills/academic-poster/SKILL.md) | https://github.com/YJlang/academic-poster | MIT |
 | [impeccable](../../.agents/skills/impeccable/SKILL.md) | https://github.com/pbakaus/impeccable | Apache-2.0 |
 | [canvas-design](../../.agents/skills/canvas-design/SKILL.md) | https://github.com/anthropics/skills | Apache-2.0 |
+| [hallmark](../../.agents/skills/hallmark/SKILL.md) | [Nutlope/hallmark](https://github.com/Nutlope/hallmark/tree/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/skills/hallmark) | MIT |
 
 各 Skill 目录已保留上游许可证。引用的字体、外部二进制程序及需要在线生成的资源不随仓库分发。运行第三方脚本前先审查实现及依赖。

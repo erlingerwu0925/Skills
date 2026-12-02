@@ -1,6 +1,6 @@
 # 07｜艺术设计
 
-本分类用于高级海报、策展前言与后记、校园作品展、大尺寸印刷和可编辑中文长文排版。以下六项 Skill 的原始 SKILL.md 和许可已经存入 `.agents/skills/`，可在 Codex 项目中识别。
+本分类用于高级海报、策展前言与后记、校园作品展、大尺寸印刷和可编辑中文长文排版。以下七项 Skill 的原始 SKILL.md 和许可已经存入 `.agents/skills/`，可在 Codex 项目中识别。
 
 | Skill | 主要用途 | Codex 调用入口 |
 |---|---|---|
@@ -10,6 +10,7 @@
 | academic-poster | 大型可编辑PPTX及文字测量 | [SKILL.md](../../.agents/skills/academic-poster/SKILL.md) |
 | impeccable | 视觉层级、字体和排版精修 | [SKILL.md](../../.agents/skills/impeccable/SKILL.md) |
 | canvas-design | 原创视觉构图与艺术创作 | [SKILL.md](../../.agents/skills/canvas-design/SKILL.md) |
+| hallmark | 网站与界面设计，包含 50 套主题和预览图 | [SKILL.md](../../.agents/skills/hallmark/SKILL.md) |
 
 ## 曲江第二学校作品展的工作流
 
